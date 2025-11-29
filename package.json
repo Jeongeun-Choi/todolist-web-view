@@ -1,0 +1,19 @@
+{
+  "name": "todolist-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "install:all": "pnpm install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.21.0",
+  "dependencies": {
+    "eslint-plugin-react-hooks": "6.1.0",
+    "lucide-react": "^0.555.0"
+  }
+}
